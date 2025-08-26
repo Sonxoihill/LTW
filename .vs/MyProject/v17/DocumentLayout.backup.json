@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VSCSharp\\MyProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|d:\\vscsharp\\myproject\\myproject\\controllers\\beveragecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|solutionrelative:myproject\\controllers\\beveragecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|d:\\vscsharp\\myproject\\myproject\\views\\beverage\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|solutionrelative:myproject\\views\\beverage\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|d:\\vscsharp\\myproject\\myproject\\views\\food\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|solutionrelative:myproject\\views\\food\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|d:\\vscsharp\\myproject\\myproject\\views\\food\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|solutionrelative:myproject\\views\\food\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|d:\\vscsharp\\myproject\\myproject\\views\\beverage\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|solutionrelative:myproject\\views\\beverage\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|d:\\vscsharp\\myproject\\myproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|solutionrelative:myproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|d:\\vscsharp\\myproject\\myproject\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA4F1F8-DADD-40B6-AFB6-25F6F0AB71D8}|MyProject\\MyProject.csproj|solutionrelative:myproject\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\VSCSharp\\MyProject\\MyProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MyProject\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\VSCSharp\\MyProject\\MyProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MyProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T15:16:44.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\VSCSharp\\MyProject\\MyProject\\Views\\Beverage\\Details.cshtml",
+              "RelativeDocumentMoniker": "MyProject\\Views\\Beverage\\Details.cshtml",
+              "ToolTip": "D:\\VSCSharp\\MyProject\\MyProject\\Views\\Beverage\\Details.cshtml*",
+              "RelativeToolTip": "MyProject\\Views\\Beverage\\Details.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T15:15:44.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\VSCSharp\\MyProject\\MyProject\\Views\\Food\\Details.cshtml",
+              "RelativeDocumentMoniker": "MyProject\\Views\\Food\\Details.cshtml",
+              "ToolTip": "D:\\VSCSharp\\MyProject\\MyProject\\Views\\Food\\Details.cshtml*",
+              "RelativeToolTip": "MyProject\\Views\\Food\\Details.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T15:13:10.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "D:\\VSCSharp\\MyProject\\MyProject\\Views\\Food\\List.cshtml",
+              "RelativeDocumentMoniker": "MyProject\\Views\\Food\\List.cshtml",
+              "ToolTip": "D:\\VSCSharp\\MyProject\\MyProject\\Views\\Food\\List.cshtml*",
+              "RelativeToolTip": "MyProject\\Views\\Food\\List.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T15:11:17.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "D:\\VSCSharp\\MyProject\\MyProject\\Views\\Beverage\\List.cshtml",
+              "RelativeDocumentMoniker": "MyProject\\Views\\Beverage\\List.cshtml",
+              "ToolTip": "D:\\VSCSharp\\MyProject\\MyProject\\Views\\Beverage\\List.cshtml*",
+              "RelativeToolTip": "MyProject\\Views\\Beverage\\List.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T15:09:27.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BeverageController.cs",
+              "DocumentMoniker": "D:\\VSCSharp\\MyProject\\MyProject\\Controllers\\BeverageController.cs",
+              "RelativeDocumentMoniker": "MyProject\\Controllers\\BeverageController.cs",
+              "ToolTip": "D:\\VSCSharp\\MyProject\\MyProject\\Controllers\\BeverageController.cs*",
+              "RelativeToolTip": "MyProject\\Controllers\\BeverageController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T15:00:48.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FoodController.cs",
+              "DocumentMoniker": "D:\\VSCSharp\\MyProject\\MyProject\\Controllers\\FoodController.cs",
+              "RelativeDocumentMoniker": "MyProject\\Controllers\\FoodController.cs",
+              "ToolTip": "D:\\VSCSharp\\MyProject\\MyProject\\Controllers\\FoodController.cs*",
+              "RelativeToolTip": "MyProject\\Controllers\\FoodController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T14:59:59.708Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
